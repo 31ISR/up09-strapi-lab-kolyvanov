@@ -66,6 +66,7 @@ _Если разворачивать локально, то это не потр
 - relation → `Bookings` (one-to-many)
 - relation → `Tags` (one-to-many)
 
+
 **`Booking`**
 - `bookedAt` (DateTime)
 - `bookingStatus` (Enumeration: confirmed / cancelled / attended)
